@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Hover Hide</title>
+</head>
+<body>
+
+  <img id="hoverImage" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1024px-React-icon.svg.png" alt="React Logo" width="300">
+
+  <script>
+    const image = document.getElementById("hoverImage");
+
+    image.addEventListener("mouseover", function () {
+      image.style.display = "none";
+    });
+
+    image.addEventListener("mouseout", function () {
+      image.style.display = "block";
+    });
+  </script>
+
+</body>
+</html>
